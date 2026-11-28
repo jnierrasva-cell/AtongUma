@@ -4,11 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AtongUma — Our Farm. Our Price. Our Dignity.</title>
+  <meta name="description" content="Atong Uma connects Davao farmers directly with buyers. Reduce middlemen. Fairer prices. Coordinated logistics. SMS-friendly for low connectivity.">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     body { font-family: 'Inter', sans-serif; }
+    .step-number { @apply flex items-center justify-center w-10 h-10 rounded-full bg-emerald-600 text-white font-bold text-lg; }
   </style>
 </head>
 <body class="bg-emerald-50 text-gray-800">
@@ -18,26 +20,69 @@
       <div class="flex items-center gap-2">
         <span class="text-2xl">🌾</span>
         <h1 class="text-xl font-bold text-emerald-800">AtongUma</h1>
+        <span class="hidden sm:inline text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">Davao Pilot</span>
       </div>
-      <nav class="hidden md:flex gap-6 text-sm font-medium">
+      <nav id="desktop-nav" class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#how" class="hover:text-emerald-600">How It Works</a>
         <a href="#prices" class="hover:text-emerald-600">Price Board</a>
         <a href="#listings" class="hover:text-emerald-600">Listings</a>
         <a href="#post" class="hover:text-emerald-600">Post Harvest</a>
+        <a href="#pilot" class="hover:text-emerald-600">Pilot</a>
       </nav>
-      <button class="md:hidden text-emerald-800">☰</button>
+      <button id="menu-btn" class="md:hidden text-emerald-800 text-2xl" aria-label="Menu">☰</button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-emerald-100 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#how" class="block py-2 hover:text-emerald-600">How It Works</a>
+      <a href="#prices" class="block py-2 hover:text-emerald-600">Price Board</a>
+      <a href="#listings" class="block py-2 hover:text-emerald-600">Listings</a>
+      <a href="#post" class="block py-2 hover:text-emerald-600">Post Harvest</a>
+      <a href="#pilot" class="block py-2 hover:text-emerald-600">Pilot</a>
     </div>
   </header>
 
   <!-- Hero -->
-  <section class="bg-gradient-to-b from-emerald-600 to-emerald-700 text-white py-16 px-4">
+  <section class="bg-gradient-to-b from-emerald-600 to-emerald-700 text-white py-16 md:py-20 px-4">
     <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-3xl md:text-5xl font-bold mb-4">Our Farm. Our Price. Our Dignity.</h2>
-      <p class="text-lg md:text-xl opacity-90 mb-8">
-        Filipino farmers sell directly to buyers. No middleman taking the profit.
+      <p class="text-emerald-200 text-sm font-medium mb-3 tracking-wide">DAVAO CITY · FARM-TO-MARKET PILOT</p>
+      <h2 class="text-3xl md:text-5xl font-bold mb-4 leading-tight">Our Farm. Our Price. Our Dignity.</h2>
+      <p class="text-lg md:text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+        Local farmers report available produce. Buyers see real supply. Orders are consolidated and delivered with less waste and fewer middlemen taking the margin.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="#listings" class="bg-white text-emerald-700 font-semibold px-6 py-3 rounded-lg hover:bg-emerald-50">Browse Listings</a>
-        <a href="#post" class="bg-emerald-800 text-white font-semibold px-6 py-3 rounded-lg hover:bg-emerald-900">Post Your Harvest</a>
+        <a href="#listings" class="bg-white text-emerald-700 font-semibold px-6 py-3 rounded-lg hover:bg-emerald-50 transition">Browse Available Produce</a>
+        <a href="#post" class="bg-emerald-800 text-white font-semibold px-6 py-3 rounded-lg hover:bg-emerald-900 transition">Post Your Harvest</a>
+      </div>
+      <p class="text-sm text-emerald-200 mt-6">SMS-friendly · Shared devices welcome · No smartphone required to participate</p>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="py-16 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-2xl md:text-3xl font-bold text-emerald-800 mb-2 text-center">How Atong Uma Works</h3>
+      <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">Simple flow designed around how farmers actually work and communicate today.</p>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="step-number mx-auto mb-4">1</div>
+          <h4 class="font-semibold text-emerald-800 mb-2">Register</h4>
+          <p class="text-sm text-gray-600">Barangay or farmer group helps create a profile and unique Farmer ID. Verification is practical and proportionate.</p>
+        </div>
+        <div class="text-center">
+          <div class="step-number mx-auto mb-4">2</div>
+          <h4 class="font-semibold text-emerald-800 mb-2">Report</h4>
+          <p class="text-sm text-gray-600">Farmers submit expected harvest via app, SMS, or barangay-assisted channel. No mobile data required.</p>
+        </div>
+        <div class="text-center">
+          <div class="step-number mx-auto mb-4">3</div>
+          <h4 class="font-semibold text-emerald-800 mb-2">Match</h4>
+          <p class="text-sm text-gray-600">Platform consolidates supply and buyer demand by produce, quantity, location, and date.</p>
+        </div>
+        <div class="text-center">
+          <div class="step-number mx-auto mb-4">4</div>
+          <h4 class="font-semibold text-emerald-800 mb-2">Move</h4>
+          <p class="text-sm text-gray-600">Collection and delivery scheduled through approved points and market-specific routes (e.g. Bankerohan, Agdao, Toril).</p>
+        </div>
       </div>
     </div>
   </section>
@@ -46,21 +91,26 @@
   <section id="prices" class="py-16 px-4">
     <div class="max-w-6xl mx-auto">
       <h3 class="text-2xl font-bold text-emerald-800 mb-2">Official Price Board</h3>
-      <p class="text-gray-600 mb-8">Reference prices posted by government so farmers know the real value of their harvest.</p>
-      <div class="grid md:grid-cols-3 gap-4">
+      <p class="text-gray-600 mb-8">Reference prices for transparency so farmers know the real value of their harvest. (Illustrative for demo — actual prices subject to partner validation.)</p>
+      <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-4">
         <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100">
-          <p class="text-sm text-gray-500">Rice (Palay)</p>
-          <p class="text-2xl font-bold text-emerald-700">₱ 22 – 26 / kg</p>
+          <p class="text-sm text-gray-500">Talong (Eggplant)</p>
+          <p class="text-2xl font-bold text-emerald-700">₱ 25 – 35 / kg</p>
+          <p class="text-xs text-gray-400 mt-1">Updated today</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100">
+          <p class="text-sm text-gray-500">Sayote</p>
+          <p class="text-2xl font-bold text-emerald-700">₱ 18 – 25 / kg</p>
           <p class="text-xs text-gray-400 mt-1">Updated today</p>
         </div>
         <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100">
           <p class="text-sm text-gray-500">Tomato</p>
-          <p class="text-2xl font-bold text-emerald-700">₱ 35 – 45 / kg</p>
+          <p class="text-2xl font-bold text-emerald-700">₱ 35 – 50 / kg</p>
           <p class="text-xs text-gray-400 mt-1">Updated today</p>
         </div>
         <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100">
-          <p class="text-sm text-gray-500">Eggplant</p>
-          <p class="text-2xl font-bold text-emerald-700">₱ 25 – 35 / kg</p>
+          <p class="text-sm text-gray-500">Sitaw (String Beans)</p>
+          <p class="text-2xl font-bold text-emerald-700">₱ 30 – 40 / kg</p>
           <p class="text-xs text-gray-400 mt-1">Updated today</p>
         </div>
       </div>
@@ -71,37 +121,40 @@
   <section id="listings" class="py-16 px-4 bg-white">
     <div class="max-w-6xl mx-auto">
       <h3 class="text-2xl font-bold text-emerald-800 mb-2">Available Harvests</h3>
-      <p class="text-gray-600 mb-8">Direct from farmers. Location, price, and farm name shown.</p>
+      <p class="text-gray-600 mb-8">Direct from participating farmers. Location, quantity, and price visible. Sample data for demo (Davao City focus).</p>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Sample card -->
-        <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition">
+        <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition bg-emerald-50/30">
           <div class="flex justify-between items-start mb-3">
-            <h4 class="font-semibold">Fresh Tomatoes</h4>
-            <span class="text-emerald-700 font-bold">₱ 40/kg</span>
-          </div>
-          <p class="text-sm text-gray-600 mb-2">Farm: Santos Family Farm</p>
-          <p class="text-sm text-gray-600 mb-4">📍 Nueva Ecija · 500 kg available</p>
-          <button class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact Farmer</button>
-        </div>
-        <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition">
-          <div class="flex justify-between items-start mb-3">
-            <h4 class="font-semibold">Eggplant (Talong)</h4>
+            <h4 class="font-semibold">Talong (Eggplant)</h4>
             <span class="text-emerald-700 font-bold">₱ 30/kg</span>
           </div>
-          <p class="text-sm text-gray-600 mb-2">Farm: Dela Cruz Farm</p>
-          <p class="text-sm text-gray-600 mb-4">📍 Laguna · 300 kg available</p>
-          <button class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact Farmer</button>
+          <p class="text-sm text-gray-600 mb-1">Farm: Calinan Vegetable Group</p>
+          <p class="text-sm text-gray-600 mb-1">Farmer ID: AU-00125</p>
+          <p class="text-sm text-gray-600 mb-4">📍 Calinan, Davao City · 100 kg available · Nov 30</p>
+          <button onclick="demoContact('Calinan Vegetable Group', 'Talong', '₱30/kg')" class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact / Express Interest</button>
         </div>
         <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition">
           <div class="flex justify-between items-start mb-3">
-            <h4 class="font-semibold">String Beans (Sitaw)</h4>
-            <span class="text-emerald-700 font-bold">₱ 28/kg</span>
+            <h4 class="font-semibold">Sayote</h4>
+            <span class="text-emerald-700 font-bold">₱ 20/kg</span>
           </div>
-          <p class="text-sm text-gray-600 mb-2">Farm: Reyes Organic</p>
-          <p class="text-sm text-gray-600 mb-4">📍 Benguet · 200 kg available</p>
-          <button class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact Farmer</button>
+          <p class="text-sm text-gray-600 mb-1">Farm: Toril Farmers Association</p>
+          <p class="text-sm text-gray-600 mb-1">Farmer ID: AU-00138</p>
+          <p class="text-sm text-gray-600 mb-4">📍 Toril, Davao City · 150 kg available · Dec 1</p>
+          <button onclick="demoContact('Toril Farmers Association', 'Sayote', '₱20/kg')" class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact / Express Interest</button>
+        </div>
+        <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition">
+          <div class="flex justify-between items-start mb-3">
+            <h4 class="font-semibold">Tomato</h4>
+            <span class="text-emerald-700 font-bold">₱ 42/kg</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-1">Farm: Buhangin Growers</p>
+          <p class="text-sm text-gray-600 mb-1">Farmer ID: AU-00152</p>
+          <p class="text-sm text-gray-600 mb-4">📍 Buhangin, Davao City · 80 kg available · Nov 30</p>
+          <button onclick="demoContact('Buhangin Growers', 'Tomato', '₱42/kg')" class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact / Express Interest</button>
         </div>
       </div>
+      <p class="text-center text-sm text-gray-500 mt-8">In the full system, buyers can submit demand in advance so the platform can consolidate loads for markets such as Bankerohan, Agdao, and Toril.</p>
     </div>
   </section>
 
@@ -109,26 +162,79 @@
   <section id="post" class="py-16 px-4">
     <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-sm border border-emerald-100">
       <h3 class="text-2xl font-bold text-emerald-800 mb-2">Post Your Harvest</h3>
-      <p class="text-gray-600 mb-6">Farmers, list what you have. Buyers will contact you directly.</p>
-      <form class="space-y-4">
-        <input type="text" placeholder="Farm / Seller Name" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-        <input type="text" placeholder="Produce (e.g. Tomatoes, Rice)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-        <input type="text" placeholder="Location (Province / Municipality)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+      <p class="text-gray-600 mb-6">Farmers or barangay-assisted reporting. List what you expect to have available. Buyers and coordinators will see it.</p>
+      <form id="harvest-form" class="space-y-4" onsubmit="return handlePost(event)">
+        <input type="text" required placeholder="Farm / Group Name" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        <input type="text" required placeholder="Produce (e.g. Talong, Sayote, Tomato)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        <input type="text" required placeholder="Barangay / Location (e.g. Calinan)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
         <div class="grid grid-cols-2 gap-4">
-          <input type="number" placeholder="Price per kg (₱)" class="border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-          <input type="number" placeholder="Quantity (kg)" class="border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+          <input type="number" required placeholder="Price per kg (₱)" class="border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+          <input type="number" required placeholder="Quantity (kg)" class="border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
         </div>
-        <input type="text" placeholder="Contact Number" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-        <button type="button" class="w-full bg-emerald-600 text-white font-semibold py-3 rounded-lg hover:bg-emerald-700">Post Harvest</button>
+        <input type="text" placeholder="Preferred contact (optional)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        <button type="submit" class="w-full bg-emerald-600 text-white font-semibold py-3 rounded-lg hover:bg-emerald-700">Post Harvest (Demo)</button>
       </form>
-      <p class="text-xs text-gray-400 mt-4 text-center">For demo purposes. Real accounts and verification coming next.</p>
+      <p class="text-xs text-gray-400 mt-4 text-center">Demo only. In the pilot, SMS reporting and barangay-assisted entry will also be available. Example SMS: AU-00125 TALONG 100KG / AVAILABLE NOV 30 / CALINAN</p>
+    </div>
+  </section>
+
+  <!-- Pilot -->
+  <section id="pilot" class="py-16 px-4 bg-emerald-900 text-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-2xl md:text-3xl font-bold mb-4">Proposed Pilot — Small, Measurable, Expandable</h3>
+      <p class="opacity-90 mb-8 max-w-2xl mx-auto">
+        Start with one or two barangays, a manageable group of farmers, and a limited set of buyers. Test registry, SMS/app reporting, order matching, and one distribution route before expanding.
+      </p>
+      <div class="grid md:grid-cols-3 gap-6 text-left">
+        <div class="bg-emerald-800/50 p-5 rounded-xl">
+          <h4 class="font-semibold mb-2">Farmer Enablement</h4>
+          <p class="text-sm opacity-90">Shared devices, SMS reporting, hands-on training led by the developer, barangay support.</p>
+        </div>
+        <div class="bg-emerald-800/50 p-5 rounded-xl">
+          <h4 class="font-semibold mb-2">Logistics Coordination</h4>
+          <p class="text-sm opacity-90">Consolidate demand, plan collection, dedicated market routes. Align with DFTC framework.</p>
+        </div>
+        <div class="bg-emerald-800/50 p-5 rounded-xl">
+          <h4 class="font-semibold mb-2">Partnership</h4>
+          <p class="text-sm opacity-90">Privately owned platform. City, barangays, and farmer groups as partners — not platform owners.</p>
+        </div>
+      </div>
+      <p class="mt-10 text-sm opacity-75">Discussion draft for exploratory partnership. All roles, costs, and operations subject to validation and legal review.</p>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-emerald-900 text-emerald-100 py-8 px-4 text-center text-sm">
-    <p class="font-medium">AtongUma</p>
-    <p class="opacity-80 mt-1">Giving farmers their well-deserved dignity. Direct from farm to buyer.</p>
+  <footer class="bg-emerald-950 text-emerald-100 py-10 px-4 text-center text-sm">
+    <p class="font-medium text-lg">AtongUma</p>
+    <p class="opacity-80 mt-2">Giving Filipino farmers their well-deserved dignity. Direct from farm to market.</p>
+    <p class="opacity-60 mt-4 text-xs">Privately developed · Davao City pilot proposal · Website backbone for mobile experience</p>
   </footer>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    // Close menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Demo interactions
+    function demoContact(farm, produce, price) {
+      alert(`Demo: Interest recorded for ${produce} from ${farm} (${price}).\n\nIn the full system this would notify the farmer or coordinator and open a safe contact channel.`);
+    }
+
+    function handlePost(e) {
+      e.preventDefault();
+      const form = e.target;
+      const data = new FormData(form);
+      alert('Demo: Harvest posted successfully!\n\nIn the pilot this would appear in the listings feed and be available for matching and logistics coordination.\n\nSMS reporting will also be supported for farmers without smartphones.');
+      form.reset();
+      return false;
+    }
+  </script>
 </body>
 </html>
