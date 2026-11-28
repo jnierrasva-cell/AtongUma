@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AtongUma — Our Farm. Our Price. Our Dignity.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-emerald-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🌾</span>
+        <h1 class="text-xl font-bold text-emerald-800">AtongUma</h1>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#prices" class="hover:text-emerald-600">Price Board</a>
+        <a href="#listings" class="hover:text-emerald-600">Listings</a>
+        <a href="#post" class="hover:text-emerald-600">Post Harvest</a>
+      </nav>
+      <button class="md:hidden text-emerald-800">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-emerald-600 to-emerald-700 text-white py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl md:text-5xl font-bold mb-4">Our Farm. Our Price. Our Dignity.</h2>
+      <p class="text-lg md:text-xl opacity-90 mb-8">
+        Filipino farmers sell directly to buyers. No middleman taking the profit.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#listings" class="bg-white text-emerald-700 font-semibold px-6 py-3 rounded-lg hover:bg-emerald-50">Browse Listings</a>
+        <a href="#post" class="bg-emerald-800 text-white font-semibold px-6 py-3 rounded-lg hover:bg-emerald-900">Post Your Harvest</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price Board -->
+  <section id="prices" class="py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-2xl font-bold text-emerald-800 mb-2">Official Price Board</h3>
+      <p class="text-gray-600 mb-8">Reference prices posted by government so farmers know the real value of their harvest.</p>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100">
+          <p class="text-sm text-gray-500">Rice (Palay)</p>
+          <p class="text-2xl font-bold text-emerald-700">₱ 22 – 26 / kg</p>
+          <p class="text-xs text-gray-400 mt-1">Updated today</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100">
+          <p class="text-sm text-gray-500">Tomato</p>
+          <p class="text-2xl font-bold text-emerald-700">₱ 35 – 45 / kg</p>
+          <p class="text-xs text-gray-400 mt-1">Updated today</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100">
+          <p class="text-sm text-gray-500">Eggplant</p>
+          <p class="text-2xl font-bold text-emerald-700">₱ 25 – 35 / kg</p>
+          <p class="text-xs text-gray-400 mt-1">Updated today</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Listings -->
+  <section id="listings" class="py-16 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-2xl font-bold text-emerald-800 mb-2">Available Harvests</h3>
+      <p class="text-gray-600 mb-8">Direct from farmers. Location, price, and farm name shown.</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Sample card -->
+        <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition">
+          <div class="flex justify-between items-start mb-3">
+            <h4 class="font-semibold">Fresh Tomatoes</h4>
+            <span class="text-emerald-700 font-bold">₱ 40/kg</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-2">Farm: Santos Family Farm</p>
+          <p class="text-sm text-gray-600 mb-4">📍 Nueva Ecija · 500 kg available</p>
+          <button class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact Farmer</button>
+        </div>
+        <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition">
+          <div class="flex justify-between items-start mb-3">
+            <h4 class="font-semibold">Eggplant (Talong)</h4>
+            <span class="text-emerald-700 font-bold">₱ 30/kg</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-2">Farm: Dela Cruz Farm</p>
+          <p class="text-sm text-gray-600 mb-4">📍 Laguna · 300 kg available</p>
+          <button class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact Farmer</button>
+        </div>
+        <div class="border border-emerald-100 rounded-xl p-5 hover:shadow-md transition">
+          <div class="flex justify-between items-start mb-3">
+            <h4 class="font-semibold">String Beans (Sitaw)</h4>
+            <span class="text-emerald-700 font-bold">₱ 28/kg</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-2">Farm: Reyes Organic</p>
+          <p class="text-sm text-gray-600 mb-4">📍 Benguet · 200 kg available</p>
+          <button class="w-full bg-emerald-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-emerald-700">Contact Farmer</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Post Harvest -->
+  <section id="post" class="py-16 px-4">
+    <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-sm border border-emerald-100">
+      <h3 class="text-2xl font-bold text-emerald-800 mb-2">Post Your Harvest</h3>
+      <p class="text-gray-600 mb-6">Farmers, list what you have. Buyers will contact you directly.</p>
+      <form class="space-y-4">
+        <input type="text" placeholder="Farm / Seller Name" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        <input type="text" placeholder="Produce (e.g. Tomatoes, Rice)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        <input type="text" placeholder="Location (Province / Municipality)" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        <div class="grid grid-cols-2 gap-4">
+          <input type="number" placeholder="Price per kg (₱)" class="border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+          <input type="number" placeholder="Quantity (kg)" class="border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        </div>
+        <input type="text" placeholder="Contact Number" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        <button type="button" class="w-full bg-emerald-600 text-white font-semibold py-3 rounded-lg hover:bg-emerald-700">Post Harvest</button>
+      </form>
+      <p class="text-xs text-gray-400 mt-4 text-center">For demo purposes. Real accounts and verification coming next.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-900 text-emerald-100 py-8 px-4 text-center text-sm">
+    <p class="font-medium">AtongUma</p>
+    <p class="opacity-80 mt-1">Giving farmers their well-deserved dignity. Direct from farm to buyer.</p>
+  </footer>
+</body>
+</html>
